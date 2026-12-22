@@ -1,0 +1,14 @@
+# Made by the computer
+__pycache__/
+.venv/
+build/
+dist/
+
+# Too large for the repository: README.md says where these come from
+bin/
+
+# Working notes and older versions
+backups/
+PROGRESS.md
+ROADMAP.md
+SPEC*.md

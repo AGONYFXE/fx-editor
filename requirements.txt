@@ -1,0 +1,34 @@
+# FX Editor dependencies - Python 3.13 (64-bit)
+# Install with:  .venv\Scripts\python.exe -m pip install -r requirements.txt
+
+# Window, buttons, sliders. Essentials = the parts we need, without the
+# several hundred MB of Qt web/3D add-ons in the full PySide6 package.
+PySide6-Essentials==6.12.1
+
+# Reading videos, sound and pictures (FFmpeg inside Python)
+av==19.1.0
+
+# Putting the layers together on the graphics card (OpenGL)
+moderngl==5.13.0
+glcontext==3.3.0
+
+# Sound output
+sounddevice==0.5.6
+cffi==2.1.1
+pycparser==3.12
+
+# Optical flow (RIFE on Vulkan). This fork supports the 4.25 models.
+rife-ncnn-vulkan-python-tntwise==1.4.5
+
+# Frame data handling (opencv is also required by the RIFE package, which
+# forgets to list it; headless = no extra windows code that clashes with Qt)
+opencv-python-headless==5.1.0.95
+numpy==2.5.5
+pillow==13.0.0
+
+# The AI of the Roto Brush on any graphics card (DirectML). pip also brings
+# small packages that it names but this app never uses.
+onnxruntime-directml==1.24.4
+
+# Packaging (stage 8)
+pyinstaller==6.22.3

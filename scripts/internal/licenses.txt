@@ -1,0 +1,10 @@
+FX Editor contains the work of others. Their licenses are in this folder, in bin\ffmpeg, bin\rife and assets\fonts\licenses.
+
+Qt and PySide6 (LGPL 3)               https://code.qt.io, https://www.gnu.org/licenses/lgpl-3.0.html
+FFmpeg with x264 and x265 (GPL 3)     https://ffmpeg.org, builds: https://github.com/BtbN/FFmpeg-Builds
+PyAV (BSD) with FFmpeg, x264, x265 (GPL)   https://github.com/PyAV-Org/PyAV
+RIFE ncnn Vulkan (MIT)                https://github.com/nihui/rife-ncnn-vulkan
+SAM 2.1 by Meta (Apache 2.0)          https://github.com/facebookresearch/sam2
+ONNX Runtime (MIT) with DirectML      https://github.com/microsoft/onnxruntime
+OpenCV (Apache 2.0)                   https://opencv.org
+NumPy (BSD), Pillow (MIT-CMU), ModernGL (MIT), sounddevice (MIT), Python (PSF)
